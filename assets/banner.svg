@@ -1,0 +1,58 @@
+<svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="50%" stop-color="#203A43"/>
+      <stop offset="100%" stop-color="#0d3b34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C9A7"/>
+      <stop offset="100%" stop-color="#2CE8B5"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="220" fill="url(#bg)"/>
+
+  <!-- floating particles -->
+  <circle cx="80" cy="40" r="2.5" fill="#2CE8B5" opacity="0.6">
+    <animate attributeName="cy" values="40;30;40" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="820" cy="60" r="3" fill="#00C9A7" opacity="0.5">
+    <animate attributeName="cy" values="60;50;60" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="140" cy="180" r="2" fill="#2CE8B5" opacity="0.4">
+    <animate attributeName="cy" values="180;170;180" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="760" cy="170" r="2.5" fill="#2CE8B5" opacity="0.5">
+    <animate attributeName="cy" values="170;160;170" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- name -->
+  <text x="450" y="100" text-anchor="middle" font-family="Segoe UI, Verdana, sans-serif"
+        font-size="52" font-weight="700" fill="#ffffff" filter="url(#glow)">
+    Abdul Raheem
+  </text>
+
+  <!-- underline accent -->
+  <rect x="330" y="118" width="240" height="4" rx="2" fill="url(#accent)">
+    <animate attributeName="width" values="0;240" dur="1.2s" fill="freeze"/>
+    <animate attributeName="x" values="450;330" dur="1.2s" fill="freeze"/>
+  </rect>
+
+  <!-- tagline -->
+  <text x="450" y="155" text-anchor="middle" font-family="Segoe UI, Verdana, sans-serif"
+        font-size="19" fill="#a9c6c2">
+    Software Engineer &#8226; MERN &amp; Django &#8226; Cloud Deployment
+  </text>
+
+  <!-- bottom wave -->
+  <path d="M0,220 L0,190 Q150,160 300,190 T600,190 T900,190 L900,220 Z" fill="#00C9A7" opacity="0.15"/>
+  <path d="M0,220 L0,205 Q150,180 300,205 T600,205 T900,205 L900,220 Z" fill="#2CE8B5" opacity="0.25"/>
+</svg>

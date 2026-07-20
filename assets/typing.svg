@@ -1,0 +1,40 @@
+<svg width="780" height="90" viewBox="0 0 780 90" xmlns="http://www.w3.org/2000/svg">
+
+  <rect width="780" height="90" fill="none"/>
+
+  <!-- line 1 -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      keyTimes="0;0;0.02;0.28;0.30;1"
+      values="0;0;1;1;0;0"
+      dur="12s" repeatCount="indefinite" begin="0s"/>
+    <text x="10" y="42" font-family="monospace" font-size="16" font-weight="bold" fill="#2CE8B5" xml:space="preserve">Building scalable full-stack applications</text>
+    <rect x="424" y="22" width="3" height="20" fill="#2CE8B5">
+      <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- line 2 -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      keyTimes="0;0.333;0.353;0.613;0.633;1"
+      values="0;0;1;1;0;0"
+      dur="12s" repeatCount="indefinite" begin="0s"/>
+    <text x="10" y="42" font-family="monospace" font-size="16" font-weight="bold" fill="#2CE8B5" xml:space="preserve">React.js - Node.js - Django - REST APIs</text>
+    <rect x="398" y="22" width="3" height="20" fill="#2CE8B5">
+      <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- line 3 -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      keyTimes="0;0.667;0.687;0.947;0.967;1"
+      values="0;0;1;1;0;0"
+      dur="12s" repeatCount="indefinite" begin="0s"/>
+    <text x="10" y="42" font-family="monospace" font-size="16" font-weight="bold" fill="#2CE8B5" xml:space="preserve">Deploying production systems with 99.9% uptime</text>
+    <rect x="490" y="22" width="3" height="20" fill="#2CE8B5">
+      <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
